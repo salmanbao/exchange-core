@@ -9,3 +9,5 @@ target/
 
 # dumps #
 dumps/state_*
+config.bat
+node_modules
