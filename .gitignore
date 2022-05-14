@@ -10,3 +10,5 @@ delombok/
 
 # dumps #
 dumps/*.ec*
+config.bat
+node_modules
